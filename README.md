@@ -1,5 +1,6 @@
 # litterlens
 
+![litterlens banner](images/banner.jpeg)
 litterlens is an automated littering detection pipeline built for CCTV footage. It employs a two-stage process:
 1. **Stage 1 (Object Detection)**: Uses YOLO11 models to identify litter and persons, applying geometry and contextual filters to detect potential littering events.
 2. **Stage 2 (Visual Reasoning)**: Uses Qwen2.5-VL (Vision-Language Model) to analyze the keyframes of candidate incidents and provide a final verdict to confirm or reject the event.
